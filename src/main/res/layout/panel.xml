@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/panel_root" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center_vertical" android:paddingHorizontal="12dp" android:background="@drawable/widget_card">
+ <ImageView android:layout_width="30dp" android:layout_height="30dp" android:src="@drawable/eye" android:contentDescription="EyePause"/>
+ <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="9dp">
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FAFFFF" android:textStyle="bold" android:textSize="15sp" android:text="EyePause" android:maxLines="1"/>
+  <TextView android:id="@+id/panel_state" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#B1C7CA" android:textSize="12sp" android:text="Off" android:maxLines="1"/>
+ </LinearLayout>
+ <TextView android:id="@+id/panel_action" android:layout_width="wrap_content" android:minWidth="50dp" android:layout_height="48dp" android:gravity="center" android:textColor="#74E7D1" android:textSize="15sp" android:textStyle="bold" android:text="Start"/>
+</LinearLayout>
